@@ -64,7 +64,7 @@ The code uses the older `openai` 0.28 interface, so keep the pinned version.
 | `Dataset/info/` | CAMEO event codes, country names and precomputed embeddings |
 | `Dataset/Output/` | Saved answers from each notebook |
 
-The events come from GDELT. The project was inspired by and compared with [MIRAI](https://arxiv.org/abs/2407.01231), a benchmark for forecasting international events with language models.
+The events come from GDELT. A related benchmark is [MIRAI](https://arxiv.org/abs/2407.01231), which tests language models on forecasting international events.
 
 ## Acknowledgements
 
