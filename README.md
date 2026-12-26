@@ -1,27 +1,66 @@
-RAG-based Event Summarization:
+# RAG-based event summarisation
 
-This repository contains the implementation of a Retrieval-Augmented Generation (RAG) system designed for event summarization, particularly in the context of geopolitical analysis. The system integrates Dense Passage Retrieval (DPR) with the generative capabilities of GPT-4 to produce contextually rich and accurate summaries. This approach significantly outperforms traditional Large Language Model (LLM)-based systems, such as MIRAI, that rely on keyword-based retrieval methods like BM25.
+Does better retrieval help a language model forecast how one country will act towards another? This project compares keyword search (BM25) with dense retrieval (DPR and SBERT) as the retrieval step in front of GPT-3.5 and GPT-4.
 
-Project Overview:
+It was my MSc Data Science dissertation at the University of Glasgow, supervised by Dr. Zaiqiao Meng. It uses event data derived from [GDELT](https://www.gdeltproject.org/) and takes MIRAI as its point of comparison.
 
-In this project, we explore how the RAG framework enhances the summarization of international events compared to traditional keyword-based systems. The project includes various experiments that compare retrieval models (DPR, SBERT, BM25) and generative models (GPT-4, GPT-3.5), with DPR-GPT-4 emerging as the most effective configuration.
+## How it works
 
-Key Components:
-Baseline_Model.ipynb: Contains the traditional BM25-based approach using GPT-3.5.
-DPR_GPT_3_5.ipynb: Implements the Dense Passage Retrieval with GPT-3.5.
-DPR_GPT_4.ipynb: Implements the Dense Passage Retrieval with GPT-4.
-Proposed_RAG.ipynb: The main notebook implementing the proposed RAG-based event summarization.
-SBERT_GPT_3_5.ipynb: Implements SBERT with GPT-3.5.
-SBERT_GPT_4.ipynb: Implements SBERT with GPT-4.
-Results
-The RAG-based system using DPR and GPT-4 has shown superior performance across multiple metrics such as Cosine Similarity, BLEU, and ROUGE, indicating its effectiveness in generating accurate and contextually rich summaries.
+```mermaid
+flowchart LR
+    Q[Query: country A, country B, date] --> R[Retriever: BM25, SBERT or DPR]
+    N[(News articles)] --> R
+    R -->|top 15 articles| G[GPT-3.5 or GPT-4]
+    G --> S[Summary and three predicted relations]
+    S --> E[Compare with the recorded CAMEO relations]
+```
 
-Dataset
-The dataset used for this project is derived from the GDELT database, which tracks global events. Due to size constraints, the dataset is hosted on Google Drive and can be accessed via the following link:
+[CAMEO](Dataset/info/CAMEO_relation.txt) is a standard set of codes for political events, such as "Make a visit" or "Express intent to meet or negotiate".
 
-Google Drive Dataset : https://drive.google.com/file/d/1q8ws-MzdIkQ2dbBza-F6D2U9_Up5tvG0/view?usp=drive_link
+## Results
 
-You can also refer directly to the GDELT database for additional data and resources.
-The auxilliary data used along with CAMEO code relations refered are also attached in the Database folder
+BM25 and DPR were each run on the same 50 queries. This table scores both saved output files with the same method.
 
-This project was developed as part of a dissertation submitted to the University of Glasgow. Special thanks to Dr. Zaiqiao Meng for his invaluable guidance and support.
+| Measure | BM25 | DPR |
+|---|---:|---:|
+| Closest predicted relation matches a recorded one exactly | 1 of 50 | 5 of 50 |
+| ROUGE-L, full response against recorded relations | 0.021 | 0.036 |
+| ROUGE-1, closest predicted relation only | 0.183 | 0.138 |
+
+DPR does better on the first two measures and BM25 on the third. With 50 queries this is a mixed result, not proof that either retriever is better.
+
+**Don't compare the scores stored in the JSON files directly.** The two notebooks calculate them differently:
+
+- **Similarity:** the BM25 notebook uses BERT embeddings, and the DPR notebook uses `text-embedding-ada-002`.
+- **BLEU and ROUGE:** the BM25 notebook scores the short predicted relations, and the DPR notebook scores the full response.
+
+The SBERT and GPT-3.5 comparison runs cover only four queries each, so they are exploratory.
+
+## Notebooks
+
+| Notebook | Retriever | Generator | Queries |
+|---|---|---|---:|
+| `Baseline_Model.ipynb` | BM25 | GPT-4 | 50 |
+| `Proposed_RAG.ipynb` | DPR | Set by `model_name` (default `gpt-3.5-turbo`) | 50 |
+| `BM25_GPT_3_5.ipynb` | BM25 | GPT-3.5 | 4 |
+| `DPR_GPT_3_5.ipynb` | DPR | GPT-3.5 | 4 |
+| `SBERT_GPT_3_5.ipynb` | SBERT | GPT-3.5 | 4 |
+| `SBERT_GPT_4.ipynb` | SBERT | GPT-4 | 4 |
+
+Saved outputs are in `Dataset/Output`. The 50-query runs are `eval_bm25_4.json` (BM25) and `DPR_GPT4.json` (DPR).
+
+## Run it
+
+1. Download the [news dataset](https://drive.google.com/file/d/1q8ws-MzdIkQ2dbBza-F6D2U9_Up5tvG0/view?usp=drive_link), which is too large for GitHub, and put `data_news_50k.csv` in `Dataset/data/`.
+2. Install the packages:
+   ```bash
+   pip install "openai==0.28" transformers sentence-transformers torch rank-bm25 tiktoken scikit-learn pandas nltk rouge-score
+   ```
+3. Set `OPENAI_API_KEY` in your environment. The notebooks make paid API calls.
+4. Check the read and save paths near the top and bottom of the notebook, since they differ between notebooks.
+
+## Limitations
+
+- The main comparison uses 50 queries, so small differences may be noise.
+- BLEU and ROUGE reward shared wording, so they suit short relation labels poorly.
+- The notebooks use an older version of the OpenAI library.
