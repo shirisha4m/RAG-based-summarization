@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.DS_Store
+# Too large for GitHub, see README
+Dataset/data/data_news*.csv

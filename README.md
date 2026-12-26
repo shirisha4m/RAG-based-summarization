@@ -23,11 +23,13 @@ BM25 and DPR were each run on the same 50 queries. This table scores both saved 
 
 | Measure | BM25 | DPR |
 |---|---:|---:|
-| Closest predicted relation matches a recorded one exactly | 1 of 50 | 5 of 50 |
+| Closest predicted relation matches a recorded one exactly | 0 of 50 | 1 of 50 |
 | ROUGE-L, full response against recorded relations | 0.021 | 0.036 |
 | ROUGE-1, closest predicted relation only | 0.183 | 0.138 |
 
-DPR does better on the first two measures and BM25 on the third. With 50 queries this is a mixed result, not proof that either retriever is better.
+Exact matches are too rare to separate the two, DPR is ahead on ROUGE-L and BM25 on ROUGE-1. With 50 queries this is a mixed result, not proof that either retriever is better.
+
+One BM25 answer and four DPR answers could not be parsed, so they have no predicted relation and count as misses.
 
 **Don't compare the scores stored in the JSON files directly.** The two notebooks calculate them differently:
 
@@ -44,23 +46,24 @@ The SBERT and GPT-3.5 comparison runs cover only four queries each, so they are 
 | `Proposed_RAG.ipynb` | DPR | Set by `model_name` (default `gpt-3.5-turbo`) | 50 |
 | `BM25_GPT_3_5.ipynb` | BM25 | GPT-3.5 | 4 |
 | `DPR_GPT_3_5.ipynb` | DPR | GPT-3.5 | 4 |
-| `SBERT_GPT_3_5.ipynb` | SBERT | GPT-3.5 | 4 |
-| `SBERT_GPT_4.ipynb` | SBERT | GPT-4 | 4 |
+| `SBERT_GPT_3_5.ipynb` | BM25, then SBERT re-ranking | GPT-3.5 | 4 |
+| `SBERT_GPT_4.ipynb` | BM25, then SBERT re-ranking | GPT-4 | 4 |
 
 Saved outputs are in `Dataset/Output`. The 50-query runs are `eval_bm25_4.json` (BM25) and `DPR_GPT4.json` (DPR).
 
 ## Run it
 
 1. Download the [news dataset](https://drive.google.com/file/d/1q8ws-MzdIkQ2dbBza-F6D2U9_Up5tvG0/view?usp=drive_link), which is too large for GitHub, and put `data_news_50k.csv` in `Dataset/data/`.
-2. Install the packages:
+2. Install the packages, using Python 3.10:
    ```bash
-   pip install "openai==0.28" transformers sentence-transformers torch rank-bm25 tiktoken scikit-learn pandas nltk rouge-score
+   pip install -r requirements.txt
    ```
 3. Set `OPENAI_API_KEY` in your environment. The notebooks make paid API calls.
-4. Check the read and save paths near the top and bottom of the notebook, since they differ between notebooks.
+4. Start Jupyter from the repository root, because the notebooks use relative paths. Several notebooks save to `Dataset/Output/forecast_results.json`, so rename that file between runs.
 
 ## Limitations
 
 - The main comparison uses 50 queries, so small differences may be noise.
+- Retrieval does not filter by date, so a query can retrieve articles published after the day it asks about.
 - BLEU and ROUGE reward shared wording, so they suit short relation labels poorly.
 - The notebooks use an older version of the OpenAI library.
