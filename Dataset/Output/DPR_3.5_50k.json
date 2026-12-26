@@ -1,0 +1,330 @@
+[
+    {
+        "query_id": "1",
+        "response_text": "Based on the recent articles and current affairs, it is likely that Australia will continue to work on improving dialogue and stabilizing ties with China. The visit by Prime Minister Anthony Albanese to China indicates a willingness to address difficult issues and progress towards a healthier and stable relationship. There have been positive developments such as the resolution of trade disputes and the commitment to resume high-level political dialogues. Overall, Australia seems inclined towards fostering cooperation and maintaining a beneficial relationship with China in the future.",
+        "ground_truth": [
+            "Express intent to meet or negotiate",
+            "Make a visit"
+        ],
+        "highest_similarity_score": {
+            "description": [
+                "Hold summit/meeting",
+                "Express intent to meet or negotiate"
+            ],
+            "similarity_score": 0.8488335492294168,
+            "cameo_code": "036"
+        },
+        "articles": [
+            {
+                "doc_id": "256172",
+                "abstract": "Australia and China : rocky road back to trade and visits - 2023-11-03\nSYDNEY, Nov 3 (Reuters) - Prime Minister Anthony Albanese will on Saturday become the first Australian leader to visit China in seven years, arriving after a period of badly strained relations with the aim of improving dialogue and stabilising ties."
+            },
+            {
+                "doc_id": "261589",
+                "abstract": "China and Australia agree to turn the page as tensions ease\nChinese President Xi Jinping said on Monday that a \"healthy and stable\" relationship with Australia served each country's interests, and that it was important to move forward with strategic ties."
+            },
+            {
+                "doc_id": "33437",
+                "abstract": "Eyeing China, U.S. and U.K. commit to nuclear sub deployment to Australia with sale to follow\nBy Bill Gertz \u2013 The Washington Times"
+            },
+            {
+                "doc_id": "56891",
+                "abstract": "Australia reaches deal with China over barley dispute as trade ties improve\nPhoto: RNZ / Samuel Rillstone"
+            },
+            {
+                "doc_id": "233179",
+                "abstract": "\"To Ensure Stable Relationship\": Australia PM To Meet China's Xi In November\nAntony Albanese's trip would be the first to China by an Australian PM since 2016 (File)"
+            },
+            {
+                "doc_id": "242099",
+                "abstract": "China-Australia relations: Canberra \u2018will not oppose\u2019 Beijing\u2019s CPTPP trade-pact bid\nIt would mark a step closer for China to join the trade bloc, which also includes Brunei, Canada, Chile, Japan, Malaysia, Mexico, New Zealand, Peru, Singapore and Vietnam."
+            },
+            {
+                "doc_id": "56790",
+                "abstract": "Australia reaches deal with China to settle barley dispute\nForeign Minister Penny Wong says Australia will suspend WTO complaint after China agreed to review tariffs."
+            },
+            {
+                "doc_id": "253518",
+                "abstract": "Australian PM's China visit will help normalize relations, says ex-trade minister\nAustralian PM's China visit will help normalize relations, says ex-trade minister"
+            },
+            {
+                "doc_id": "57399",
+                "abstract": "Australia, China Agree on Plan to Potentially End Barley Tariffs\n(Bloomberg) -- Australia will temporarily suspend a World Trade Organization case against China over tariffs on barley while Beijing undertakes a review of the restrictions, in a potential breakthrough to the long-running dispute between the two nations."
+            },
+            {
+                "doc_id": "289361",
+                "abstract": "Australia joins Philippines to patrol South China Sea\n\"This inaugural Maritime Cooperative Activity and those that may follow are a practical manifestation of the growing and deepening strategic and defense partnership between our countries,\" he said on the social media platform X, formerly known as Twitter."
+            },
+            {
+                "doc_id": "262457",
+                "abstract": "China & Australia to resume annual summits as trade picks up steam\nChina & Australia to resume annual summits as trade picks up steam"
+            },
+            {
+                "doc_id": "261202",
+                "abstract": "China's Xi meets Australian PM Albanese in Beijing\nChinese leader Xi Jinping met with Australian Prime Minister Anthony Albanese in Beijing on Monday, state media reported, a high-water mark in their nations' ties following years of tensions that cut billions of dollars in trade."
+            },
+            {
+                "doc_id": "15184",
+                "abstract": "China ready to restart economic, trade exchange mechanism with Australia\nThis aerial photo taken on Nov. 5, 2022 shows a view of the Yangpu international container terminal in the Yangpu Economic Development Zone, south China's Hainan Province. [Photo/Xinhua]"
+            },
+            {
+                "doc_id": "44855",
+                "abstract": "What does it mean for Indo-Pacific?\nUS PRESIDENT Joe Biden, UK prime minister Rishi Sunak and Australian prime minister Anthony Albanese, leaders of the AUKUS, laid out a three-phase strategy that finally results in Canberra and London building an advanced nuclear submarine for Australia\u2019s defence. The metadata about the three countries\u2019 bold strategy to counter China\u2019s quick military buildup in the Pacific was made public on March 13, more than a year after the AUKUS pact was initially signed. Under this multi-decade pact, the partners (the US, the UK, and Australia) will allocate technology, labour and financing to develop a combined fleet of sophisticated nuclear-powered submarines, thereby installing a stronger naval force in the Indo-Pacific region. In the first phase of the pact, Perth\u2019s naval base, HMAS Stirling, will undergo massive reconstruction worth $8 billion, where the nuclear-powered submarines will be stationed in Western Australia starting in the early 2030s. Under this agreement, Australia will acquire nuclear-powered submarines as part of the AUKUS security deal, which the military\u2019s senior brass believes is the most important for Britain since the US helped it become one of the few nuclear powers in 1958."
+            },
+            {
+                "doc_id": "263483",
+                "abstract": "Australia-China to Restart High-Level Political Dialogue After Leaders Meet\n\u201cWhile there are differences between us, both Australia and China benefit from cooperation and dialogue,\u201d said the Australian prime minister."
+            }
+        ]
+    },
+    {
+        "query_id": "2",
+        "response_text": "Based on the recent developments and agreements between Palestine, Israel, and other countries, it is possible that Palestine will continue to navigate its relations with Israel cautiously while also expanding ties with other nations like China and potentially Saudi Arabia. The recent agreements and partnerships suggest a complex and evolving diplomatic landscape for Palestine in the coming months.",
+        "ground_truth": [
+            "Make statement",
+            "Make an appeal or request",
+            "Consult",
+            "Make a visit",
+            "Host a visit",
+            "Praise or endorse",
+            "Return or release",
+            "Investigate",
+            "Disapprove",
+            "Criticize or denounce",
+            "Accuse",
+            "Threaten",
+            "Arrest or detain",
+            "Use unconventional violence",
+            "Abduct or hijack or take hostage",
+            "Use conventional military force",
+            "Fight with small arms and light weapons",
+            "Engage in mass killings"
+        ],
+        "highest_similarity_score": {
+            "description": [
+                "Palestine may maintain cautious engagement with Israel while expanding ties with other countries like China and Saudi Arabia",
+                "Use conventional military force"
+            ],
+            "similarity_score": 0.775073861642701,
+            "cameo_code": "190"
+        },
+        "articles": [
+            {
+                "doc_id": "50437",
+                "abstract": "Tag: Palestinian-Israeli relations \u2013 NBC Connecticut\nIsrael announced Wednesday that it would be allowing all American citizens, including dual-nationality Palestinians from the West Bank and Gaza Strip, to enter the country through its international airport as part of an agreement to qualify for a visa waiver program with the U.S."
+            },
+            {
+                "doc_id": "50390",
+                "abstract": "Tag: Palestinian-Israeli relations \u2013 NBC 5 Dallas-Fort Worth\nIsrael announced Wednesday that it would be allowing all American citizens, including dual-nationality Palestinians from the West Bank and Gaza Strip, to enter the country through its international airport as part of an agreement to qualify for a visa waiver program with the U.S."
+            },
+            {
+                "doc_id": "109279",
+                "abstract": "China, Palestine ink pact to upgrade ties\nChina has established a \u201cstrategic partnership\u201d with Palestine following talks between Chinese President Xi Jinping and visiting Palestinian President Mahmoud Abbas in Beijing on Wednesday. \u201cIt will serve as an important milestone in China-Palestine relations that builds on past achievements and heralds a brighter future,\u201d Xi said in a statement."
+            },
+            {
+                "doc_id": "168868",
+                "abstract": "Israel prepares to send aid to quake-hit Morocco\nJERUSALEM, Sept. 9 (Xinhua) -- Israeli Prime Minister Benjamin Netanyahu on Saturday instructed his government to prepare assistance for Morocco, hours after a strong earthquake hit the North African country on Friday night."
+            },
+            {
+                "doc_id": "40133",
+                "abstract": "Saudi deal with Iran worries Israel, shakes up Middle East\nIn this photo released by Xinhua News Agency, Ali Shamkhani, the secretary of Iran's Supreme National Security Council, at right, shakes hands with Saudi national security adviser Musaad bin Mohammed al-Aiban, at left, as Wang Yi, China's most senior diplomat, looks on, at center, for a photo during a closed meeting held in Beijing, Saturday, March 11, 2023. Iran and Saudi Arabia agreed Friday to reestablish diplomatic relations and reopen embassies after seven years of tensions. The major diplomatic breakthrough negotiated with China lowers the chance of armed conflict between the Mideast rivals, both directly and in proxy conflicts around the region. (Luo Xiaoguang/Xinhua via AP)"
+            },
+            {
+                "doc_id": "175642",
+                "abstract": "Three years on, how have the Abraham Accords helped the UAE?\nWhile trade and travel have increased between Israel and the United Arab Emirates, questions remain about the issue of Palestine."
+            },
+            {
+                "doc_id": "264245",
+                "abstract": "Why Israel Should Adopt an Immediate Ceasefire\nIt is counter-intuitive that any country winning a military struggle would initiate a call for an immediate ceasefire. But that is precisely what Israel needs to do to achieve their primary objective, preserving the nation-state of Israel. By pursuing its current war with Hamas, Israel is working against that goal."
+            },
+            {
+                "doc_id": "205423",
+                "abstract": "From 1947 to 2023: Retracing the complex, tragic Israeli-Palestinian conflict\nThe Israeli-Palestinian conflict was reignited once again on October 7 after a surprise offensive launched by Hamas against Israel. In retaliation, Israel ordered air strikes and a \"complete siege\" of the Gaza Strip, the Hamas-run Palestinian enclave. This is a new deadly episode in a conflict that has its roots deep in the mid-20th century. FRANCE 24 traces its history."
+            },
+            {
+                "doc_id": "217261",
+                "abstract": "The Geopolitics of Al-Aqsa Flood\nPhoto Credit: The Cradle"
+            },
+            {
+                "doc_id": "32470",
+                "abstract": "Saudi deal with Iran worries Israel, shakes up Middle East\nSaudi deal with Iran worries Israel, shakes up Middle East"
+            },
+            {
+                "doc_id": "2233",
+                "abstract": "Where to from here?\nThis year, on 15 May 2023, the United Nations will, finally, recognise the Palestinian Nakba Day, commemorating the tragedy\u2019s 75th anniversary. Ninety UN member-states voted for the recognition, with 30 voting against. New Zealand, ever aware of its loyalty to the USA and other \u2018traditional allies\u2019, calculatingly abstained from voting, along with 46 other nations. The Zionist ideology has such powerful supporters that it has taken a divided world three-quarters of a century to reach even this point of humanitarian recognition. Last year saw 144 Palestinians killed by Israeli forces \u2013 the highest number in 18 years with Israeli military Occupation and land-grabbing in what remains of Palestine set to continue."
+            },
+            {
+                "doc_id": "239761",
+                "abstract": "The Strategic Objectives of Hamas\nThe October 7, 2023, Hamas strike is explained by certain global events preceding it. Arab states were warming up to Israel. Bahrain and the UAE normalized relations with Israel in 2020. Saudi Arabia was all set to follow suit. On September 22, 2023, Israeli Prime Minister Benjamin Netanyahu held up a map at the United Nations General Assembly, that placed the West Bank and Gaza within the boundaries of sovereign Israel."
+            },
+            {
+                "doc_id": "64914",
+                "abstract": "The Israel-Palestine Conflict: How the Palestinian Resistance Is Changing the Equation\nWhen Israel launched a war against the Gaza Strip in August 2022, it declared that its target was the Islamic Jihad only. Indeed, neither Hamas nor the other Gaza-based groups engaged directly in the fighting. Nevertheless, the war then raised more questions than answers."
+            },
+            {
+                "doc_id": "13633",
+                "abstract": "Israel, Sudan Lay Foundation for \u2018Historic\u2019 Peace Agreement\nIsrael\u2019s foreign minister hammered out details with the leader of Sudan\u2019s transitional government in Khartoum."
+            },
+            {
+                "doc_id": "265852",
+                "abstract": "Israel-Hamas War: What Is The Two-State Solution?\nPalestinians leave the northern part of the Gaza to flee the central and southern parts of the Gaza Strip on November 08, 2023. Anadolu Agency via Getty Images"
+            }
+        ]
+    },
+    {
+        "query_id": "3",
+        "response_text": "Based on the current articles and events, it is likely that Kenya will maintain a diplomatic stance towards the United Kingdom in 2023. The recent rulings and agreements involving the UK and other countries suggest that the UK is actively engaging in global partnerships and agreements, which may have an indirect impact on its relations with Kenya. However, it is important to monitor further developments and interactions between the two countries to accurately predict the future of their relationship.",
+        "ground_truth": [
+            "Host a visit"
+        ],
+        "highest_similarity_score": {
+            "description": [
+                "Diplomatic relations",
+                "Host a visit"
+            ],
+            "similarity_score": 0.7959395328048762,
+            "cameo_code": "043"
+        },
+        "articles": [
+            {
+                "doc_id": "275246",
+                "abstract": "UK's plan to deport asylum seekers to Rwanda ruled unlawful by top court\nThe UK's Supreme Court has ruled that the Rwanda asylum policy is unlawful, in a major blow for Rishi Sunak\u2019s promise to \u201cstop the boats\u201d."
+            },
+            {
+                "doc_id": "87640",
+                "abstract": "Cleverly to visit Caribbean and South America to seek \u2018enhanced\u2019 ties\nThe agreement marked Britain\u2019s biggest trade deal since leaving the EU but critics say the impact will be limited, with official estimates suggesting it will add just \u00a31.8 billion a year to the economy after 10 years, representing less than 1% of UK GDP."
+            },
+            {
+                "doc_id": "4096",
+                "abstract": "Britain signs landmark defence pact with Japan in 'Indo-Pacific tilt'\nThe British and Japanese prime ministers signed what Downing Street called a \"hugely significant\" new defence deal that could see troops deployed to each others' countries as the pair met in London on Wednesday."
+            },
+            {
+                "doc_id": "21732",
+                "abstract": "China\u2019s \u201cWolf Warrior\u201d Diplomacy Is Pushing The UK Away\nIn early 2018, UK Prime Minister Theresa May visited China with a British business delegation, seeking a free trade deal and expressing optimism over Beijing\u2019s \u201cone country, two systems\u201d formula for governing Hong Kong (Global Times, January 31, 2018; Zaobao, January 31, 2018). On her first foreign trip since moving to 10 Downing Street, she promised that the \u201cgolden era of relations\u201d between the UK and China would be even better after Brexit (Xinhua, February 1, 2018). Since May\u2019s visit, however, a great deal has happened to move UK-China relations in the opposite direction, with the PRC\u2019s suppression of mass demonstrations in Hong Kong (Global Times, July 29, 2020); the implementation of the 2020 Hong Kong National Security Law that London sees as a breach of \u201cone country, two systems\u201d (PRC Ministry of Foreign Affairs [FMPRC], June 12, 2020); the British riposte in offering a path to citizenship for Hong Kongers (Gov.cn, April 14, 2021); and the escalation of tensions between China and its trading partners, particularly the UK\u2019s closest ally, America (FMPRC, September 24, 2021; Xinhua, October 5, 2021)."
+            },
+            {
+                "doc_id": "226576",
+                "abstract": "UK's Sunak heads to Israel Thursday, then region - Downing Street\n(Alliance News) - British Prime Minister Rishi Sunak will travel to Israel on Thursday before heading to other countries in the region in an effort to deescalate the Israel-Gaza conflict, his office has said."
+            },
+            {
+                "doc_id": "33293",
+                "abstract": "UK boosts defense spending in response to Russia and China\nUK boosts defense spending in response to Russia and China"
+            },
+            {
+                "doc_id": "168789",
+                "abstract": "UK and India can \u2018work through\u2019 trade deal obstacles, PM says\nThe Prime Minister, who is the first British leader of Indian descent, told reporters during his flight from London to New Delhi on Thursday that an agreement was \u201cnot a given\u201d but his comments have gradually become more positive since arriving at the G20."
+            },
+            {
+                "doc_id": "47673",
+                "abstract": "World in brief: April 3, 2023\nKENYA: Opposition leader Raila Odinga called on Sunday for a temporary halt to anti-government protests in Kenya after President William Ruto urged his opponents to negotiate with him."
+            },
+            {
+                "doc_id": "4706",
+                "abstract": "Britain, Japan Sign \u2018Landmark\u2019 Military Agreement\nThe pact will allow the countries to deploy their troops on each other's soil"
+            },
+            {
+                "doc_id": "26420",
+                "abstract": "Sunak set for Brexit treaty D-Day as he holds \u2018final talks\u2019 with EU on protocol\nThe Prime Minister will meet European Commission president Ursula von der Leyen in Windsor, Berkshire, on Monday to discuss a \u201crange of complex challenges\u201d around the Northern Ireland Protocol, Downing Street said."
+            },
+            {
+                "doc_id": "180106",
+                "abstract": "A tale of two summits\nReflecting a polarised world, two major summits, within a span of three weeks, with some overlap in membership in different continents, presented a sharp contrast in goals and outcomes. The Summit of BRICS hosted by South Africa, and the G-20 Summit held in India, in August and September respectively, are contrasting examples."
+            },
+            {
+                "doc_id": "286879",
+                "abstract": "UK and South Korea issue warning over North Korea-linked cyber attacks\nThe joint advisory is the first time the NCSC has issued such a warning without partnership from other Five Eyes agencies \u2013 those in Australia, Canada, New Zealand and the US \u2013 and comes during the state visit to the UK by South Korean President Yoon Suk Yeol."
+            },
+            {
+                "doc_id": "282993",
+                "abstract": "UK and South Korea to launch trade talks during presidential state visit\nSouth Korean President Yoon Suk Yeol\u2019s three-day state visit begins on Tuesday."
+            },
+            {
+                "doc_id": "88879",
+                "abstract": "Japan, Britain strike \u2018historic accord\u2019 on cooperation in defense, clean energy, semiconductors\nHey there, time traveller!"
+            },
+            {
+                "doc_id": "89622",
+                "abstract": "UK and Japan Agree to New China-Bashing Defence Pact\nThe UK and Japan are set to sign a new China-bashing defensive pact aimed at securing the Indo-Pacific, reports on Thursday suggest."
+            }
+        ]
+    },
+    {
+        "query_id": "4",
+        "response_text": "Based on the articles and current affairs, it is likely that Russia will continue its military efforts in Ukraine, potentially moving nuclear weapons to Belarus and facing setbacks in Crimea. The relations between Russia and Ukraine are expected to remain strained, with ongoing conflict and diplomatic challenges.",
+        "ground_truth": [
+            "Praise or endorse",
+            "Use conventional military force",
+            "Fight with small arms and light weapons"
+        ],
+        "highest_similarity_score": {
+            "description": [
+                "Military action in Ukraine with potential nuclear weapon deployment",
+                "Use conventional military force"
+            ],
+            "similarity_score": 0.8146448999671352,
+            "cameo_code": "190"
+        },
+        "articles": [
+            {
+                "doc_id": "268279",
+                "abstract": "Russian forces \u2018trying to surround\u2019 east Ukraine stronghold; Germany pledges to meet NATO target\nA Ukrainian infantryman walks along a trench in the mud after the rain on Nov. 9, 2023, in an area the military calls the \"Horlivka front,\" an urban-type settlement in Toretsk urban hromada, Donetsk Oblast, eastern Ukraine."
+            },
+            {
+                "doc_id": "174925",
+                "abstract": "Catastrophic damage to Putin\u2019s fleet in Crimea\nRome, September 15, 2023 \u2013 A severe blow to\u2026 Russia In the War in Ukraine. Military sources in Kiev reported that 72nd Mechanized Brigade The Moscow army will be completely defeated within two days. The head of intelligence in the Russian administration was \u201celiminated\u201d. Also today, the periodic report issued by the British services confirms that in the fighting that took place two days ago in Sevastopol crimea peninsula, The Russian fleet suffered \u201ccatastrophic damage,\u201d the Ukrainians reported, \u201cdespite the fact that the Defense Ministry\u201d in Moscow tried to downplay it."
+            },
+            {
+                "doc_id": "105819",
+                "abstract": "Russia will move tactical nuclear weapons to Belarus in early July, Putin says\nBelarusian President Alexander Lukashenko (R) and Russian President Vladimir Putin (L) appeared alongside one another in Minsk, Belarus, in December 2022. The two have agreed to station Russian tactical nuclear weapons in Belarus. Photo by Kremlin | License Photo"
+            },
+            {
+                "doc_id": "129256",
+                "abstract": "Russia\u2019s War & China\u2019s Ambition Remake Eurasian Energy Routes\nPutin\u2019s chef and international villain par excellence, Yevgeny Prigozhin\u2019s half-baked coup against Russia\u2019s Vladimir Putin highlighted just how toxic Russia has become as a global business partner. While Prigozhin ostensibly failed and his power base is being purged, his failed coup revealed the fragility of the Russian state."
+            },
+            {
+                "doc_id": "22422",
+                "abstract": "Russia-Ukraine war: Key events in the year since Russia invaded Ukraine\nRussian President Vladimir Putin announced on Feb. 21, 2022, that he had recognized two Russian-backed separatist areas in eastern Ukraine, Donetsk and Luhansk, as independent states."
+            },
+            {
+                "doc_id": "143307",
+                "abstract": "Russia's War in Ukraine Latest News Updates: July 31, 2023\nCarol Massar and Tim Stenovec bring together the latest news from the world of business and finance and the interesting stories of global technology, politics, economics and more by harnessing the power of Bloomberg Businessweek reporters and editors."
+            },
+            {
+                "doc_id": "16819",
+                "abstract": "Russia-Ukraine War Latest News Updates: February 10, 2023\nCarol Massar and Tim Stenovec bring together the latest news from the world of business and finance and the interesting stories of global technology, politics, economics and more by harnessing the power of Bloomberg Businessweek reporters and editors."
+            },
+            {
+                "doc_id": "163837",
+                "abstract": "What\u2019s at Stake When T\u00fcrkiye\u2019s Leader Meets Putin in Bid to Reestablish Black Sea Grain Deal\nRussia Consolidates its Gains in 2024 and Prepares for The Rift in the Western Camp to Widen"
+            },
+            {
+                "doc_id": "342",
+                "abstract": "Ukraine, January 2023 Monthly Forecast : Security Council Report\nIn January 2023, the Security Council may hold one or more meetings on the situation in Ukraine, depending on developments on the ground."
+            },
+            {
+                "doc_id": "19323",
+                "abstract": "The leaders of neighboring countries are going to Putin \u2013 important decisions are coming? \u2013 DOS\nFebruary 16, 2023, 12:53 \u2013 BLiTZ \u2013 News In the near future, Russian President Vladimir Putin plans to meet with the leaders of Belarus and South Ossetia \u2013 Alexander Lukashenko and Alan Gagloev, respectively. The authors of \u201cRussian Spring\u201d pay attention to this, asking the question: \u201cIs something being prepared?\u201d"
+            },
+            {
+                "doc_id": "6218",
+                "abstract": "Russia to make \u2018major changes\u2019 to armed forces from 2023 to 2026\n(Reuters) \u2013 Russia said on Tuesday that it would make \u201cmajor changes\u201d to its armed forces from 2023 to 2026, promising to shake up its military structure after months of setbacks on the battlefield in Ukraine."
+            },
+            {
+                "doc_id": "163761",
+                "abstract": "Russo-Ukraine War\nA number of claims and counterclaims are being made on the Ukraine-Russia conflict on the ground and online. While GlobalSecurity.org takes utmost care to accurately report this news story, we cannot independently verify the authenticity of all statements, photos and videos."
+            },
+            {
+                "doc_id": "160520",
+                "abstract": "Russo-Ukraine War\nA number of claims and counterclaims are being made on the Ukraine-Russia conflict on the ground and online. While GlobalSecurity.org takes utmost care to accurately report this news story, we cannot independently verify the authenticity of all statements, photos and videos."
+            },
+            {
+                "doc_id": "255452",
+                "abstract": "Russia's War in Ukraine Latest News: November 3, 2023\nNext in Sports explores new sports, as well as innovations in existing pastimes, illustrating what's happening around the corner and across the globe."
+            },
+            {
+                "doc_id": "183128",
+                "abstract": "September 23, 2023 Russia-Ukraine news\nRussian Foreign Minister Sergey Lavrov holds a press conference during the United Nations General Assembly on September 23 in New York City. David Dee Delgado/Getty Images"
+            }
+        ]
+    }
+]

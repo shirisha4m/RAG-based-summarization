@@ -1,0 +1,330 @@
+[
+    {
+        "query_id": "1",
+        "response_text": "As per the information from recent articles, it is highly likely that Australia will continue to pursue a more amicable relationship with China. Prime Minister Anthony Albanese has demonstrated interest in mending ties with China, as evident from his visit to China, the first by an Australian leader since 2016. The talks of potentially ending barley tariffs and the agreement to suspend the World Trade Organization case against China are positive steps towards improving trade relations between the two nations. However, Australia's relations with China may be influenced by its commitments to its allies, such as the United States and the UK, especially in light of the AUKUS alliance. Therefore, while Australia is likely to work towards greater economic cooperation with China, it is also expected to maintain a balance with its security and defense strategies vis-a-vis China.",
+        "ground_truth": [
+            "Express intent to meet or negotiate",
+            "Make a visit"
+        ],
+        "highest_similarity_score": {
+            "description": [
+                "Australia balances diplomacy between China and Western Allies",
+                "Express intent to meet or negotiate"
+            ],
+            "similarity_score": 0.33036747574806213,
+            "cameo_code": "036"
+        },
+        "articles": [
+            {
+                "doc_id": "167657",
+                "abstract": "Australian PM to visit China soon as both sides hail progress\nSYDNEY - Australia and China have made progress in returning to \u201cunimpeded trade\u201d but more progress is needed, Australian Prime Minister Anthony Albanese said on Thursday as he met Chinese Premier Li Qiang at a regional summit in Indonesia."
+            },
+            {
+                "doc_id": "15765",
+                "abstract": "'Important step' to better Australia ties\nVisitors gather at the Australia booth during the 2022 China International Fair for Trade in Services in Beijing in September. [Photo/China Daily]"
+            },
+            {
+                "doc_id": "167287",
+                "abstract": "China-Australia relations: Canberra \u2018should not set preconditions\u2019 for Albanese\u2019s China visit\nBut the details, many of which extend beyond the economic sphere, are still being ironed out before Albanese\u2019s long-awaited China trip \u2013 four months after Beijing extended him an \u201cin-principle\u201d invite"
+            },
+            {
+                "doc_id": "233966",
+                "abstract": "Australia\u2019s premier to meet Xi in Beijing\nCANBERRA, Australia -- Australian Prime Minister Anthony Albanese said he will visit China in early November to meet President Xi Jinping, making the announcement Sunday before he departed for the United States to meet with President Joe Biden."
+            },
+            {
+                "doc_id": "232432",
+                "abstract": "Australian prime minister announces China visit hours before leaving for US to meet Biden\nCANBERRA, Australia (AP) \u2014 Australian Prime Minister Anthony Albanese said he will visit China in early November to meet President Xi Jinping, making the announcement Sunday hours before he departed for the United States to meet with President Joe Biden."
+            },
+            {
+                "doc_id": "33689",
+                "abstract": "US, allies unveil nuclear-powered submarine plan for Australia to counter China ambitions\nBritain to take delivery of its first SSN-AUKUS submarine in the late 2030s and Australia in early 2040s"
+            },
+            {
+                "doc_id": "243763",
+                "abstract": "Australia's understanding of China ties should not be hijacked by US clich\u00e9s\nIllustration: Xia Qing/Global Times"
+            },
+            {
+                "doc_id": "85921",
+                "abstract": "PM confident of progress with China trade talks\nPrime Minister Anthony Albanese is confident \u201cpositive\u201d talks between Australian and Chinese ministers on removing trade sanctions will lead to progress."
+            },
+            {
+                "doc_id": "257788",
+                "abstract": "Albanese Visits Beijing, Trying to Break the Australia-China Ice\nPlease note that this article was automatically translated using Microsoft Azure AI, Open AI, and Google Translation AI. We cannot ensure that the entire content is translated accurately. If you spot any errors or inconsistencies, contact us at hotline@kompas.id , and we'll make every effort to address them. Thank you for your understanding."
+            },
+            {
+                "doc_id": "256592",
+                "abstract": "Anthony Albanese begins China trip tomorrow, to become first Australian PM to visit China since 2016\nAnthony Albanese will become the first Australian prime minister in seven years to visit China when he embarks on a three-day visit starting Saturday."
+            },
+            {
+                "doc_id": "57399",
+                "abstract": "Australia, China Agree on Plan to Potentially End Barley Tariffs\n(Bloomberg) -- Australia will temporarily suspend a World Trade Organization case against China over tariffs on barley while Beijing undertakes a review of the restrictions, in a potential breakthrough to the long-running dispute between the two nations."
+            },
+            {
+                "doc_id": "56840",
+                "abstract": "China, Australia reach consensus on barley dispute within WTO framework: MOFCOM\nA cargo ship carrying imported Canadian barley berthed at a port in Nantong, East China's Jiangsu Province on January 3, 2023. Photo: cnsphoto"
+            },
+            {
+                "doc_id": "110249",
+                "abstract": "Moscow warns Canberra \u2018we will act accordingly\u2019 following government\u2019s plan to terminate lease for new Russian embassy near Parliament House\nRussia has hit out at Australia following the Albanese government\u2019s decision to terminate their lease agreement to use a site in Canberra for a second embassy."
+            },
+            {
+                "doc_id": "56551",
+                "abstract": "Australia suspends WTO case against China on barley tariffs\nCANBERRA, Australia \u2014 Australia suspended a complaint to the World Trade Organization in a bid to reopen the Chinese market to Australian barley for the first time in three years in the new government\u2019s latest step toward repairing relations with Beijing."
+            },
+            {
+                "doc_id": "33185",
+                "abstract": "Biden announces nuclear submarine deal with the UK and Australia to take on China\nPresident Joe Biden has agreed to sell three fast-attack nuclear submarines to Australia in a deal with the United Kingdom to combat the growing threat of China."
+            }
+        ]
+    },
+    {
+        "query_id": "2",
+        "response_text": "Given the ongoing conflicts and deteriorating relations, it is highly likely that Palestine will continue to maintain a hostile stance against Israel on 2023-11-01. This could potentially manifest in further militaristic actions, public condemnation of Israel's actions, or diplomatic efforts to garner international support. There is also a chance for Palestine to strengthen its alliances with supportive nations such as China, Iran, and others in a bid to counter Israel's dominance. It is important to note that these predictions are subject to considerable uncertainty, contingent on immediate circumstances and global geopolitical shifts.",
+        "ground_truth": [
+            "Make statement",
+            "Make an appeal or request",
+            "Consult",
+            "Make a visit",
+            "Host a visit",
+            "Praise or endorse",
+            "Return or release",
+            "Investigate",
+            "Disapprove",
+            "Criticize or denounce",
+            "Accuse",
+            "Threaten",
+            "Arrest or detain",
+            "Use unconventional violence",
+            "Abduct or hijack or take hostage",
+            "Use conventional military force",
+            "Fight with small arms and light weapons",
+            "Engage in mass killings"
+        ],
+        "highest_similarity_score": {
+            "description": [
+                "Palestine maintains its militaristic approach against Israel.",
+                "Use conventional military force"
+            ],
+            "similarity_score": 0.37025779485702515,
+            "cameo_code": "190"
+        },
+        "articles": [
+            {
+                "doc_id": "228278",
+                "abstract": "Erasing Palestine\nAs the siege and bombardment of Gaza continues at full force, killing hundreds each day, maiming many more and wiping entire families out of the civil registry, the international community is still watching idly by. The global conversation on the assault on Gaza is shifting towards the annexation of yet another part of historic Palestine by Israel, with countries around the world rushing not to prevent the injustice but to ensure Palestinians made into refugees as a result won\u2019t end up coming their way."
+            },
+            {
+                "doc_id": "196361",
+                "abstract": "Why Israel-Palestine conflict escalating?\nOn October 7, the Islamic Resistance Movement (Hamas) in the Gaza Strip, a Palestinian territory, launched an attack on Israel and advanced from land, sea, and air towards the Israel-controlled areas along the Gaza border. This new round of conflict between Israel and Palestine has already resulted in over 1,100 casualties on both sides, with thousands of people injured."
+            },
+            {
+                "doc_id": "257449",
+                "abstract": "Labour will work for a Palestinian state | David Lammy\nFifty years ago, at the height of the Yom Kippur war, there was a deep fear that the wars between Israel and Egypt might never end. With devastating losses in the Sinai and whole armies facing encirclement by the Suez Canal, few expected the narrow diplomatic openings to lead to a lasting peace between the foes. Today we face a situation just as perilous. Hamas\u2019s appalling terrorism against Israel on 7 October led to the darkest day in Jewish history since the Holocaust, while the humanitarian catastrophe in Gaza is playing out on an unimaginable scale, with thousands of civilians dead, streets flattened and more than a million people displaced."
+            },
+            {
+                "doc_id": "194429",
+                "abstract": "'India-Middle East-Economic Corridor is effectively dead': Fears grow as Israel declares war on Hamas\nHamas' unprovoked attack on Israel and subsequent response by Tel Aviv can reverse some of the ambitious initiatives in the Middle East. The US has been pushing for normalisation of the relationship between Saudi Arabia and Israel, and an economic corridor from India to Europe that will pass through the Middle East. The fate of these two now hangs in balance as Tel Aviv has declared war, and is bombarding the Gaza Strip following the deadliest attack in years by the militant organisation Hamas on Israel."
+            },
+            {
+                "doc_id": "226353",
+                "abstract": "Erasing Palestine\nWhat is happening in Palestine can no longer be described as genocide, or even ethnic cleansing. It is beyond mass extermination \u2013 it is total erasure."
+            },
+            {
+                "doc_id": "109032",
+                "abstract": "China, Palestine upgrade ties to \u2018milestone\u2019 strategic partnership\nChinese President Xi Jinping shakes hands with visiting Palestinian President Mahmoud Abbas at the Great Hall of the People in Beijing on June 14, 2023. Photo: Xinhua"
+            },
+            {
+                "doc_id": "116253",
+                "abstract": "Why China can\u2019t broker peace between Israel and Palestine\nAhmadi Ali & Ahmed Alqarout"
+            },
+            {
+                "doc_id": "203412",
+                "abstract": "India\u2019s stance on Israel and misplaced concerns of its impact on India\u2019s leadership of Global South\nAs the Hamas began the gruesome campaign against the Israel last week, the world once again seemed to have been divided on the issue of Israel Palestine conflict. Yet, as the horrific images of the Hamas attack on Israel surfaced, its brutality became almost impossible to ignore. As the global community calculated their individual positions, there was curious apprehension on what position India will assume. Not surprisingly, India opted to support the Israel against the terror attacks. The Indian prime minister was quick to air India\u2019s stance on it \u2013 Prime Minister Narendra Modi twitted \u201cDeeply shocked by the news of terrorist attacks in Israel. Our thoughts and prayers are with the innocent victims and their families. We stand in solidarity with Israel at this difficult hour\u201d \u2013 the comment was consciously a brief one, carefully crafted to convey the essentials and did not involve any support to or a priori condonation of Israeli response which has just only started."
+            },
+            {
+                "doc_id": "229574",
+                "abstract": "Narendra Modi Reiterates India's Principle Position On Palestine, Here Is What It Is\nNearly two weeks after the deadliest conflict between Israel and Palestine in recent memory broke out, killing thousands of civilians on both sides, Indian Prime Minister Narendra Modi on Thursday spoke to Palestinian Authority President Mahmoud Abbas and assured him that New Delhi will continue to send humanitarian assistance for the Palestinian people."
+            },
+            {
+                "doc_id": "264033",
+                "abstract": "Indonesia's stance on Palestine will never change: minister\n... the ultimate goal of our relations with the Palestinian nation and people is the creation of a sovereign state for Palestine."
+            },
+            {
+                "doc_id": "210525",
+                "abstract": "Millions of Muslims stage protests worldwide to decry Israeli atrocities against Palestinians\nMillions of Muslims across the world held protests to condemn the Israeli regime\u2019s atrocities against the people of Palestine as the Tel Aviv regime is pounding the Gaza Strip with thousands of bombs and imposing a complete siege on the area."
+            },
+            {
+                "doc_id": "201140",
+                "abstract": "Hamas Attack Against Israel Seeks To Counter-Shape Regional Order In Middle East \u2013 Analysis\nBy Observer Research Foundation"
+            },
+            {
+                "doc_id": "115571",
+                "abstract": "Israel imitates the Nazis with its murderous attacks on Palestinians!\nISRAELI forces on Thursday evening sealed off the main entrance to Duma village, south of the occupied West Bank city of Nablus, according to a local official."
+            },
+            {
+                "doc_id": "227575",
+                "abstract": "Iran FM calls for political, economic sanctions on Israel, trial of its leaders over Gaza strikes\nIran FM calls for political, economic sanctions on Israel, trial of its leaders over Gaza strikes"
+            },
+            {
+                "doc_id": "287433",
+                "abstract": "'Spain to unilaterally recognize Palestine even if EU doesn't'\nSpain's Prime Minister Pedro Sanchez announced that Madrid would unilaterally recognize an independent Palestinian state, even if such a decision contradicts the opinion of the European Union, as he said the recent hostage deal was not enough and a permanent cease-fire was necessary."
+            }
+        ]
+    },
+    {
+        "query_id": "3",
+        "response_text": "Based on current events and trends, it is anticipated that Kenya's relation with the United Kingdom will maintain a friendly stance but with increased calls for reconciliations and compensation for historical injustices suffered during the colonial era. However, incidences like the recent interception and diversion of a Kenya Airways plane from Heathrow may strain the relationship, and there will be important attention to security concerns. The UK's recent warm reception of the Kenyan monarch suggests an intention to maintain a positive diplomatic relationship. Economic collaboration is also likely to continue, particularly considering the UK's strong historical and cultural ties with Kenya.",
+        "ground_truth": [
+            "Host a visit"
+        ],
+        "highest_similarity_score": {
+            "description": [
+                "United Kingdom (UK) and Kenya conduct negotiations or dialogue",
+                "Host a visit"
+            ],
+            "similarity_score": 0.21029634773731232,
+            "cameo_code": "043"
+        },
+        "articles": [
+            {
+                "doc_id": "254018",
+                "abstract": "ELKANA: Why King Charles III's visit raises Kenya\u2019s profile\nKenya holds symbolic significance for Charles' family because of what it represented for his late mother, Queen Elizabeth who was in Kenya when she learned her father had died and she had become queen."
+            },
+            {
+                "doc_id": "124748",
+                "abstract": "Kenya delays reopening border with Somalia: All the details\nAl-Shabab\u2019s ongoing violence in Kenya further delays border reopening as the two countries\u2019 tumultuous relationship intensifies."
+            },
+            {
+                "doc_id": "85371",
+                "abstract": "Kenya agrees to reopen Somalia border after 12-year closure\nBy MARY WAMBUI More by this Author"
+            },
+            {
+                "doc_id": "248305",
+                "abstract": "King Charles' real test begins as Kenyans demand compensation\nKing Charles' real test begins as Kenyans demand compensation"
+            },
+            {
+                "doc_id": "202479",
+                "abstract": "King Charles III\u2019s Visit to Kenya Sparks Calls for National Apology and Reconciliation\nCharles III in Kenya"
+            },
+            {
+                "doc_id": "251018",
+                "abstract": "King Charles Shares Details of Prince William's Proposal to 'My Beloved Daughter-in-Law' Kate Middleton in Kenya\nThe British royal family's ties to Kenya are strong \u2014 and it's even where Prince William chose to propose to Kate Middleton!"
+            },
+            {
+                "doc_id": "165391",
+                "abstract": "Caretaker FM to visit UK next week\nCaretaker Foreign Minister Jalil Abbas Jilani will undertake his maiden foreign trip next week, as he is set to travel to the United Kingdom (UK)."
+            },
+            {
+                "doc_id": "129202",
+                "abstract": "Iranian President Ebrahim Raisi Kicks Off Africa Tour in Kenya\nKenyan President William Ruto welcomed Iranian counterpart Ebrahim Raisi to Nairobi on Wednesday. This is the first leg of a trip that will take Raisi to Uganda and Zimbabwe and aims to bolster Iran\u2019s political, economic and trade ties with the African nations."
+            },
+            {
+                "doc_id": "230548",
+                "abstract": "OKWANY: What is at stake for Kenyan foreign policy in Israel-Palestine conflict\nOn Saturday October 7 2023, Hamas, a Palestinian violent extremist organisation (VEO) and a political party that emerged from the Egyptian Brotherhood doctrine in the 1940s, launched a terror attack on the south of Israel, capturing Israelis as hostages, and killing both civilians and soldiers."
+            },
+            {
+                "doc_id": "128650",
+                "abstract": "Iran President Raisi visit to Kenya delayed\nBy NATION AFRICA More by this Author"
+            },
+            {
+                "doc_id": "22845",
+                "abstract": "Jill Biden heads to Namibia, Kenya; part of US-Africa push\nJill Biden headed for Africa on Tuesday, first stop Namibia, declaring as she departed Washington that she had \u201ca lot to accomplish\u201d during a five-day visit focused on empowering women and young people and addressing food insecurity."
+            },
+            {
+                "doc_id": "206802",
+                "abstract": "Kenya Airways plane intercepted and diverted from Heathrow to Stansted\nKenya Airways plane intercepted and diverted from Heathrow to Stansted"
+            },
+            {
+                "doc_id": "130897",
+                "abstract": "Iranian President Ebrahim Raisi Kicks Off Africa Tour in Kenya\nIranian President Ebrahim Raisi Kicks Off Africa Tour in Kenya"
+            },
+            {
+                "doc_id": "136863",
+                "abstract": "Joint Statement on Kosovo\nThe following is the text of a joint statement by the Governments of the United States of America and France, Italy, Germany, and the United Kingdom."
+            },
+            {
+                "doc_id": "241389",
+                "abstract": "Woman guilty of taking British toddler to Kenya for FGM in legal first\nAmina Noor at The Old Bailey (Picture: Central News)"
+            }
+        ]
+    },
+    {
+        "query_id": "4",
+        "response_text": "Given the current hostilities observed at the beginning of 2023, continued tensions between Russia and Ukraine are likely to persist into November 2023. Signs of escalation may include further military activities in eastern Ukraine, particularly towards the city of Bakhmut in the Donetsk region where recent Russian troops\u2019 reinforcement is observed. Russia is also involved in diplomatic conflicts with Australia, and downgrades in relations with Baltic states such as Estonia, suggesting a rigid stance towards hostile parties or perceived threats. Simultaneously, Russia seems to maintain and even deepen ties with countries like North Korea, hinting at a possible strategy to secure alliances against common adversaries. However, the dynamics are complicated and could be influenced by other geopolitical factors, such as negotiations on international trade (example - the Black Sea grain deal involving Turkey) and the involvement of major powers like China and France, as well as global forums like the upcoming G20 summit. In summary, Russia's stance towards Ukraine on 2023-11-01 seems to be confrontational, although potential intervention by third-party nations or bodies may create room for diplomatic maneuvers.",
+        "ground_truth": [
+            "Praise or endorse",
+            "Use conventional military force",
+            "Fight with small arms and light weapons"
+        ],
+        "highest_similarity_score": {
+            "description": [
+                "CAMEO:190 - Use unconventional violence, not specified below",
+                "Fight with small arms and light weapons"
+            ],
+            "similarity_score": 0.45729202032089233,
+            "cameo_code": "193"
+        },
+        "articles": [
+            {
+                "doc_id": "342",
+                "abstract": "Ukraine, January 2023 Monthly Forecast : Security Council Report\nIn January 2023, the Security Council may hold one or more meetings on the situation in Ukraine, depending on developments on the ground."
+            },
+            {
+                "doc_id": "165533",
+                "abstract": "Putin Says Hopefully Moscow, Ankara Will Agree on Turkiye Gas Hub Soon\nPutin Says Hopefully Moscow, Ankara Will Agree on Turkiye Gas Hub Soon"
+            },
+            {
+                "doc_id": "70655",
+                "abstract": "Ukraine Latest: Russia Launches Strikes on Kyiv, Other Cities\n(Bloomberg) -- Russia unleashed a fresh wave of aerial attacks across Ukraine early Friday morning, killing at least five people and destroying several buildings. Explosions were heard in the capital, Kyiv, marking the first assault there in more than a month."
+            },
+            {
+                "doc_id": "173729",
+                "abstract": "Stronger ties between Putin and Kim could see a \u2018Cold War-like coalition\u2019 form in northeast Asia\nWith Moscow desperately in need of a resupply of ammunition from Pyongyang due to its prolonged war in Ukraine , a potential arms trade between the two countries could revive a \u201cCold War-like coalition\u201d which seeks to challenge the alliance between the US, Japan and South Korea in the Asia-Pacific region, according to a Chinese scholar from the Beijing-based China Institutes of Contemporary International Relations (CICIR)."
+            },
+            {
+                "doc_id": "110249",
+                "abstract": "Moscow warns Canberra \u2018we will act accordingly\u2019 following government\u2019s plan to terminate lease for new Russian embassy near Parliament House\nRussia has hit out at Australia following the Albanese government\u2019s decision to terminate their lease agreement to use a site in Canberra for a second embassy."
+            },
+            {
+                "doc_id": "8322",
+                "abstract": "Russia, Estonia expel ambassadors amid \u2018destroyed\u2019 relations\nMOSCOW (AP) \u2014 Russia and Estonia on Monday were expelling the ambassadors from each other\u2019s countries in a tit-for-tat move, saying that their diplomatic missions will be headed by charges d\u2019affaires as relations between the countries sank to a new low over Ukraine."
+            },
+            {
+                "doc_id": "145357",
+                "abstract": "Ukraine Recap: Kyiv Downs Drones, Seeks More Air Defense Systems\n(Bloomberg) -- US Secretary of State Antony Blinken used a United Nations session on global food security to hit at Russia for disrupting the flow of food with its war on Ukraine and its withdrawal from the international grain deal. \u201cEvery member of this council, every member of the United Nations, should tell Moscow, \u2018Enough,\u2019\u201d Blinken told the Security Council. \u201cEnough using the Black Sea as blackmail. Enough treating the world\u2019s vulnerable people as leverage.\u201d"
+            },
+            {
+                "doc_id": "73091",
+                "abstract": "Increased challenges to Indian diplomacy\nIndia\u2019s diplomatic efforts are set to be put to the test in the coming months, with two significant leadership summits on the horizon. The Shanghai Cooperation Organisation (SCO) and G20 meetings in June and September, respectively, will present challenges for Indian diplomats. The G20 summit is expected to be dominated by discussions around Ukraine, with Western nations seeking to condemn Russia in a joint statement. Meanwhile, the SCO summit is likely to focus on blaming the US for stoking conflict and selectively targeting China and Russia."
+            },
+            {
+                "doc_id": "8445",
+                "abstract": "Russia, Estonia expel ambassadors amid \u2018destroyed\u2019 relations\nMOSCOW (AP) \u2014 Russia and Estonia on Monday were expelling the ambassadors from each other\u2019s countries in a tit-for-tat move, saying that their diplomatic missions will be headed by charges d\u2019affaires."
+            },
+            {
+                "doc_id": "188867",
+                "abstract": "Show of solidarity in Kyiv after cracks emerge in western unity towards Ukraine\nSlovenia minister of foreign affairs Tanja Fajon talks to media before the EU-Ukraine foreign ministers' meeting in Kyiv on Monday. Photograph: Sergei Supinsky/AFP via Getty Images"
+            },
+            {
+                "doc_id": "67861",
+                "abstract": "China Says It Respects Sovereignty Of Ex-Soviet States, After EU Uproar Over Ukraine Comment\nChina respects the status of former Soviet member states as sovereign nations, its foreign ministry said on Monday, after comments by its envoy to Paris triggered an uproar among European capitals."
+            },
+            {
+                "doc_id": "50140",
+                "abstract": "France\u2019s Macron visits China seeking breakthrough in Ukraine war\nFrench president is expected to push Chinese counterpart Xi not to side with Russia while shoring up economic ties."
+            },
+            {
+                "doc_id": "189150",
+                "abstract": "Pashinyan's Ratifying Rome Statute Is Hardest Slap For Russia\nRena Murshud Read more"
+            },
+            {
+                "doc_id": "182788",
+                "abstract": "Poland's Prime Minister Mateusz Morawiecki: Volodymyr Zelensky should never insult Poland again\nHighlights: Poland's Prime Minister Mateusz Morawiecki: Volodymyr Zelensky should never insult Poland again. The grain dispute between Poland and Ukraine over grain imports is entering the next round. Zelenski caused anger when he told the United Nations General Assembly in New York that his government was trying to preserve land routes for exports. Polish President Andrzej Duda tried to de-escalate, saying that the dispute would not significantly strain good bilateral relations. The Polish public's perception of relations between the two countries has changed \"radically\""
+            },
+            {
+                "doc_id": "167928",
+                "abstract": "Why the Chinese President chose to skip G20 summit\nDon\u2019t play the role of a spoiler,\u201d said Jake Sullivan, US President Joe Biden\u2019s National Security Adviser, referring to China while briefing mediapersons ahead of Biden\u2019s visit to India. The US, India and other G20 members would encourage China to set aside divisive issues and play a constructive role in addressing pressing international problems, he added."
+            }
+        ]
+    }
+]
