@@ -1,71 +1,69 @@
-# RAG-based event summarization
+# RAG-based event summarisation
 
-Given two countries and a date, what is one likely to do towards the other? This project retrieves relevant news articles, asks a GPT model to answer from them, and checks the predicted actions against real events coded in [GDELT](https://www.gdeltproject.org/).
+Does better retrieval help a language model forecast how one country will act towards another? This project compares keyword search (BM25) with dense retrieval (DPR and SBERT) as the retrieval step in front of GPT-3.5 and GPT-4.
 
-It compares three ways of finding the articles: keyword search (BM25), BM25 with Sentence-BERT re-ranking, and Dense Passage Retrieval (DPR). It was my MSc Data Science dissertation at the University of Glasgow.
+It was my MSc Data Science dissertation at the University of Glasgow, supervised by Dr. Zaiqiao Meng. It uses event data derived from [GDELT](https://www.gdeltproject.org/) and takes MIRAI as its point of comparison.
 
 ## How it works
 
 ```mermaid
 flowchart LR
-    Q["Query: country A, country B, date"] --> R["Retriever<br/>BM25, BM25 + SBERT, or DPR"]
-    N[("50,000 news articles")] --> R
-    R -->|top 15 articles| G["GPT-3.5 or GPT-4"]
-    G --> S["Written answer"]
-    G --> D["Three predicted actions"]
-    D --> E["Compare with the recorded events"]
+    Q[Query: country A, country B, date] --> R[Retriever: BM25, SBERT or DPR]
+    N[(News articles)] --> R
+    R -->|top 15 articles| G[GPT-3.5 or GPT-4]
+    G --> S[Summary and three predicted relations]
+    S --> E[Compare with the recorded CAMEO relations]
 ```
 
-For example, query 1 asks what Australia will do towards China on 1 November 2023. The recorded events are "Express intent to meet or negotiate" and "Make a visit". Actions are described using [CAMEO](Dataset/info/CAMEO_relation.txt), a standard list of event types.
+[CAMEO](Dataset/info/CAMEO_relation.txt) is a standard set of codes for political events, such as "Make a visit" or "Express intent to meet or negotiate".
+
+## Results
+
+BM25 and DPR were each run on the same 50 queries. This table scores both saved output files with the same method.
+
+| Measure | BM25 | DPR |
+|---|---:|---:|
+| Closest predicted relation matches a recorded one exactly | 0 of 50 | 1 of 50 |
+| ROUGE-L, full response against recorded relations | 0.021 | 0.036 |
+| ROUGE-1, closest predicted relation only | 0.183 | 0.138 |
+
+Exact matches are too rare to separate the two, DPR is ahead on ROUGE-L and BM25 on ROUGE-1. With 50 queries this is a mixed result, not proof that either retriever is better.
+
+One BM25 answer and four DPR answers could not be parsed, so they have no predicted relation and count as misses.
+
+**Don't compare the scores stored in the JSON files directly.** The two notebooks calculate them differently:
+
+- **Similarity:** the BM25 notebook uses BERT embeddings, and the DPR notebook uses `text-embedding-ada-002`.
+- **BLEU and ROUGE:** the BM25 notebook scores the short predicted relations, and the DPR notebook scores the full response.
+
+The SBERT and GPT-3.5 comparison runs cover only four queries each, so they are exploratory.
 
 ## Notebooks
 
-| Notebook | Retrieval | Queries run | Saved answers |
-|---|---|---:|---|
-| [Baseline_Model](Baseline_Model.ipynb) | BM25 | 50 | [eval_bm25_4.json](Dataset/Output/eval_bm25_4.json) |
-| [Proposed_RAG](Proposed_RAG.ipynb) | DPR | 50 | [DPR_GPT4.json](Dataset/Output/DPR_GPT4.json) |
-| [BM25_GPT_3_5](BM25_GPT_3_5.ipynb) | BM25 | 4 | [BM25_3_5_1.json](Dataset/Output/BM25_3_5_1.json) |
-| [SBERT_GPT_3_5](SBERT_GPT_3_5.ipynb) | BM25, then SBERT re-ranking | 4 | [SBERT_3.5_50k.json](Dataset/Output/SBERT_3.5_50k.json) |
-| [SBERT_GPT_4](SBERT_GPT_4.ipynb) | BM25, then SBERT re-ranking | 4 | [SBERT_4_50k.json](Dataset/Output/SBERT_4_50k.json) |
-| [DPR_GPT_3_5](DPR_GPT_3_5.ipynb) | DPR | 4 | [DPR_3.5_50k.json](Dataset/Output/DPR_3.5_50k.json) |
+| Notebook | Retriever | Generator | Queries |
+|---|---|---|---:|
+| `Baseline_Model.ipynb` | BM25 | GPT-4 | 50 |
+| `Proposed_RAG.ipynb` | DPR | Set by `model_name` (default `gpt-3.5-turbo`) | 50 |
+| `BM25_GPT_3_5.ipynb` | BM25 | GPT-3.5 | 4 |
+| `DPR_GPT_3_5.ipynb` | DPR | GPT-3.5 | 4 |
+| `SBERT_GPT_3_5.ipynb` | BM25, then SBERT re-ranking | GPT-3.5 | 4 |
+| `SBERT_GPT_4.ipynb` | BM25, then SBERT re-ranking | GPT-4 | 4 |
 
-The 4-query notebooks were quick trials for choosing a design. The `model_name` argument of `classify_relationship` sets the GPT model.
-
-Each saved answer holds the model's text, the recorded events, the closest matching pair of actions with its similarity score, and the articles retrieved.
-
-## Limitations
-
-- **Similarity scores are not comparable between retrievers.** The BM25 notebooks measure similarity with BERT, the SBERT notebooks with MiniLM and the DPR notebooks with OpenAI's ada-002, and each model has its own scale. BLEU and ROUGE are also computed differently in the two 50-query notebooks.
-- **Retrieval does not filter by date.** A query can retrieve articles published after the date it asks about, so this measures explaining events rather than strictly forecasting them.
-- **The samples are small**: 50 queries at most, all from November 2023.
+Saved outputs are in `Dataset/Output`. The 50-query runs are `eval_bm25_4.json` (BM25) and `DPR_GPT4.json` (DPR).
 
 ## Run it
 
-You need Python 3.10, an OpenAI API key (calls are billed), and ideally a GPU for the DPR notebooks, which encode all 50,000 articles.
+1. Download the [news dataset](https://drive.google.com/file/d/1q8ws-MzdIkQ2dbBza-F6D2U9_Up5tvG0/view?usp=drive_link), which is too large for GitHub, and put `data_news_50k.csv` in `Dataset/data/`.
+2. Install the packages, using Python 3.10:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Set `OPENAI_API_KEY` in your environment. The notebooks make paid API calls.
+4. Start Jupyter from the repository root, because the notebooks use relative paths. Several notebooks save to `Dataset/Output/forecast_results.json`, so rename that file between runs.
 
-```bash
-git clone https://github.com/shirisha4m/RAG-based-summarization.git
-cd RAG-based-summarization
-pip install -r requirements.txt
-export OPENAI_API_KEY="..."
-jupyter notebook
-```
+## Limitations
 
-Download the [news articles from Google Drive](https://drive.google.com/file/d/1q8ws-MzdIkQ2dbBza-F6D2U9_Up5tvG0/view?usp=drive_link) and save them as `Dataset/data/data_news_50k.csv`. The other data files are already in the repository. Start Jupyter from the repository root, because the notebooks use relative paths.
-
-The code uses the older `openai` 0.28 interface, so keep the pinned version.
-
-## Data
-
-| Path | Contents |
-|---|---|
-| `Dataset/data/test_subset/` | 100 queries with their recorded events. The notebooks use the first 50. |
-| `Dataset/data/test/` | The full set of 705 queries |
-| `Dataset/info/` | CAMEO event codes, country names and precomputed embeddings |
-| `Dataset/Output/` | Saved answers from each notebook |
-
-The events come from GDELT. A related benchmark is [MIRAI](https://arxiv.org/abs/2407.01231), which tests language models on forecasting international events.
-
-## Acknowledgements
-
-Thanks to Dr. Zaiqiao Meng for guidance and support throughout the dissertation.
+- The main comparison uses 50 queries, so small differences may be noise.
+- Retrieval does not filter by date, so a query can retrieve articles published after the day it asks about.
+- BLEU and ROUGE reward shared wording, so they suit short relation labels poorly.
+- The notebooks use an older version of the OpenAI library.
